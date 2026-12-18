@@ -1,0 +1,28 @@
+---
+layout: default
+---
+<div class="section" style="padding-top:8px">
+  <div class="wrap blog">
+    <nav data-aria-en="You are here" data-aria-ml="നിങ്ങൾ ഇവിടെയാണ്" aria-label="You are here">
+      <ol class="crumbs"><li><a href="/"><span class="t-en">Home</span><span class="t-ml" lang="ml">ഹോം</span></a></li><li aria-current="page"><span class="t-en">Blogs</span><span class="t-ml" lang="ml">ബ്ലോഗുകൾ</span></li></ol>
+    </nav>
+    <h1><span class="t-en">Blog</span><span class="t-ml" lang="ml">ബ്ലോഗ്</span></h1>
+    <p class="lead"><span class="t-en">Notes on teaching, accessibility and the tools I make.</span><span class="t-ml" lang="ml">പഠിപ്പിക്കൽ, accessibility, ഞാൻ ഉണ്ടാക്കുന്ന ടൂളുകൾ എന്നിവയെക്കുറിച്ചുള്ള കുറിപ്പുകൾ.</span></p>
+
+    {%- if site.posts.size > 0 %}
+    <h2 class="vh"><span class="t-en">All posts, newest first</span><span class="t-ml" lang="ml">എല്ലാ പോസ്റ്റുകളും, പുതിയത് ആദ്യം</span></h2>
+    <ul class="post-list">
+      {%- for post in site.posts %}
+      <li class="post-item" lang="{{ post.lang }}">
+        <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+        <p class="post-date">{% include date.html date=post.date %}</p>
+        <p>{{ post.excerpt | strip_html | strip_newlines | truncate: 240 }}</p>
+        <a class="more" href="{{ post.url | relative_url }}"><span class="t-en" lang="en">Read more<span class="vh">: <span lang="{{ post.lang }}">{{ post.title | escape }}</span></span></span><span class="t-ml" lang="ml">കൂടുതൽ വായിക്കാം<span class="vh">: {{ post.title | escape }}</span></span></a>
+      </li>
+      {%- endfor %}
+    </ul>
+    {%- else %}
+    <p class="note"><span class="t-en">There are no posts yet. Please check back soon.</span><span class="t-ml" lang="ml">ഇതുവരെ പോസ്റ്റുകളൊന്നുമില്ല. ഉടൻ വരും.</span></p>
+    {%- endif %}
+  </div>
+</div>

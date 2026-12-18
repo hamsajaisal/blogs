@@ -1,0 +1,3 @@
+{%- assign d = include.date -%}
+{%- assign mi = d | date: "%-m" | minus: 1 -%}
+<time datetime="{{ d | date: '%Y-%m-%d' }}"><span class="t-en" lang="en">{{ d | date: "%-d %B %Y" }}</span><span class="t-ml" lang="ml">{{ d | date: "%Y" }} {{ site.ml_months[mi] }} {{ d | date: "%-d" }}</span></time>

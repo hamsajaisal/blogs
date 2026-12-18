@@ -1,0 +1,18 @@
+---
+layout: default
+---
+<div class="section" style="padding-top:8px">
+  <div class="wrap blog">
+    <nav data-aria-en="You are here" data-aria-ml="നിങ്ങൾ ഇവിടെയാണ്" aria-label="You are here">
+      <ol class="crumbs"><li><a href="/"><span class="t-en">Home</span><span class="t-ml" lang="ml">ഹോം</span></a></li><li><a href="{{ '/' | relative_url }}"><span class="t-en">Blogs</span><span class="t-ml" lang="ml">ബ്ലോഗുകൾ</span></a></li><li aria-current="page" lang="{{ page.lang }}">{{ page.title | escape }}</li></ol>
+    </nav>
+    <article class="post" lang="{{ page.lang }}">
+      <h1>{{ page.title | escape }}</h1>
+      <p class="post-date">{% include date.html date=page.date %}</p>
+      <div class="prose">
+        {{ content }}
+      </div>
+    </article>
+    <p class="back"><a href="{{ '/' | relative_url }}"><span class="t-en">Back to all blog posts</span><span class="t-ml" lang="ml">എല്ലാ ബ്ലോഗ് പോസ്റ്റുകളിലേക്കും മടങ്ങാം</span></a></p>
+  </div>
+</div>

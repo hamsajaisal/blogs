@@ -1,0 +1,16 @@
+/* Blog additions. The main look comes from /assets/site.css of the main site. */
+.blog { max-width: 760px; }
+.blog h1 { margin-top: 18px; }
+.post-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 20px; }
+.post-item { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 24px; box-shadow: var(--shadow); }
+.post-item h3 { margin: 0 0 4px; }
+.post-item h3 a { color: var(--ink); }
+.post-item p { margin: 0 0 12px; }
+.post-item .more { font-weight: 700; color: var(--brand); }
+.post-date { color: var(--soft); font-size: .98rem; margin: 0 0 14px; }
+.post .prose { margin-top: 20px; }
+.post .prose h2 { margin-top: 36px; }
+.post .prose img { max-width: 100%; height: auto; border-radius: 12px; }
+.post .prose ul, .post .prose ol { margin: 0 0 18px; padding-left: 1.4em; }
+.post .prose blockquote { margin: 0 0 18px; padding: 8px 18px; border-left: 5px solid var(--gold); background: var(--card); border-radius: 8px; }
+.back { margin-top: 40px; font-weight: 600; }

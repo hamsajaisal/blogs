@@ -1,0 +1,28 @@
+# Blog of Hamsa Jaisal KP — served at https://hamsajaisal.com/blogs/
+# The custom domain is set only in the main repo (hamsajaisal.github.io).
+# Do not add a CNAME file here.
+
+title: Blog – Hamsa Jaisal
+description: Blog posts by Hamsa Jaisal KP
+url: https://hamsajaisal.com
+baseurl: /blogs
+permalink: /:title/
+timezone: Asia/Kolkata
+
+plugins:
+  - jekyll-feed
+
+# Every post uses the "post" layout and is Malayalam unless the post says "lang: en".
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      lang: ml
+
+ml_months: [ജനുവരി, ഫെബ്രുവരി, മാർച്ച്, ഏപ്രിൽ, മേയ്, ജൂൺ, ജൂലൈ, ഓഗസ്റ്റ്, സെപ്റ്റംബർ, ഒക്ടോബർ, നവംബർ, ഡിസംബർ]
+
+exclude:
+  - README.md
+  - post-template.md
